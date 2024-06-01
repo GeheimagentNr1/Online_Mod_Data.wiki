@@ -1,5 +1,5 @@
-For all mods, the following versions are supported.
-Minecraft versions, for which the mod is not released, are not supported.
+For all mods, the following versions are supported.  
+Minecraft versions, for which the mod is not released, are not supported.  
 
 Support                   | Supported Minecraft Versions
 ------------------------- | ----------------------------
