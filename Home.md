@@ -1,3 +1,4 @@
 # Supported Versions
+You can find a text version [here](https://github.com/GeheimagentNr1/Online_Mod_Data/wiki/Supported-Versions).  
 ![Supported Versions](https://github.com/GeheimagentNr1/Online_Mod_Data/blob/master/Supported_Versions.png)
 
