@@ -1,4 +1,4 @@
-For all mods, the following versions are supported.  
+For all mods, the following versions are supported:  
 
 Support                   | Supported Minecraft Versions
 ------------------------- | ----------------------------
